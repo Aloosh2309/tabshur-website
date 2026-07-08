@@ -1,0 +1,38 @@
+[
+  {
+    "id": "st-1",
+    "value": 120,
+    "suffix": "+",
+    "label": {
+      "ar": "مشروع منجز",
+      "en": "Projects delivered"
+    }
+  },
+  {
+    "id": "st-2",
+    "value": 45,
+    "suffix": "+",
+    "label": {
+      "ar": "عميل سعيد",
+      "en": "Happy clients"
+    }
+  },
+  {
+    "id": "st-3",
+    "value": 8,
+    "suffix": "M+",
+    "label": {
+      "ar": "وصول رقمي",
+      "en": "Digital reach"
+    }
+  },
+  {
+    "id": "st-4",
+    "value": 6,
+    "suffix": "",
+    "label": {
+      "ar": "سنوات من الإبداع",
+      "en": "Years of creativity"
+    }
+  }
+]

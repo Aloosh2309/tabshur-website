@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "eyebrow": { "ar": "استوديو إبداعي سعودي", "en": "A Saudi Creative Studio" },
+    "title": { "ar": "نرسم القصص التي تبقى", "en": "We draw stories that stay" },
+    "subtitle": {
+      "ar": "طبشور استوديو إبداعي شغوف بصناعة القصص، نساعد روّاد الأعمال والعلامات التجارية على الوصول إلى جمهورهم عبر حملات اجتماعية وتجارب مؤثرة.",
+      "en": "Tabshur is a creative studio with a passion for storytelling. We help entrepreneurs and brands reach the right audience through social and experiential campaigns."
+    },
+    "ctaWork": { "ar": "استكشف أعمالنا", "en": "Explore our work" },
+    "ctaContact": { "ar": "تواصل معنا", "en": "Get in touch" }
+  },
+  "about": {
+    "title": { "ar": "من نحن", "en": "Who we are" },
+    "body": {
+      "ar": "بدأنا من فكرة بسيطة: كل علامة تجارية تملك قصة تستحق أن تُروى. في طبشور نمزج بين الإبداع والاستراتيجية لنحوّل الأفكار إلى تجارب بصرية وحملات تفاعلية تترك أثرًا حقيقيًا لدى الجمهور.",
+      "en": "We started from a simple idea: every brand has a story worth telling. At Tabshur we blend creativity with strategy to turn ideas into visual experiences and campaigns that leave a real mark."
+    }
+  },
+  "founder": {
+    "show": true,
+    "name": { "ar": "مؤسس طبشور", "en": "Founder of Tabshur" },
+    "role": { "ar": "رسالة المؤسس", "en": "Founder's message" },
+    "quote": {
+      "ar": "طموحنا هو منافسنا الأول؛ نبدأ من الفكرة، ونترك لإبداعنا أن يصنع الفرق في كل قصة نرويها.",
+      "en": "Our ambition is our first competitor; we start from the idea and let our creativity make the difference in every story we tell."
+    },
+    "image": "/uploads/ph-4.jpg"
+  },
+  "contact": {
+    "email": "hello@tabshur.sa",
+    "phone": "+966 50 000 0000",
+    "address": { "ar": "الرياض، المملكة العربية السعودية", "en": "Riyadh, Saudi Arabia" },
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d463877.06!2d46.5!3d24.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03890d489399%3A0xba974d1c98e79fd5!2sRiyadh!5e0!3m2!1sen!2ssa!4v1700000000000"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/tabshurr1",
+    "twitter": "",
+    "linkedin": "https://www.linkedin.com/company/tabshur",
+    "youtube": "",
+    "tiktok": "",
+    "whatsapp": ""
+  },
+  "seo": {
+    "title": { "ar": "طبشور | استوديو إبداعي سعودي", "en": "Tabshur | Saudi Creative Studio" },
+    "description": {
+      "ar": "طبشور استوديو إبداعي سعودي متخصص في صناعة القصص، الحملات الاجتماعية، والتجارب التفاعلية للعلامات التجارية.",
+      "en": "Tabshur is a Saudi creative studio specialized in storytelling, social campaigns and experiential brand activations."
+    }
+  }
+}

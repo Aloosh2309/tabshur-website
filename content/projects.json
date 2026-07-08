@@ -1,0 +1,59 @@
+[
+  {
+    "id": "pr-1",
+    "slug": "brand-launch-campaign",
+    "title": { "ar": "حملة إطلاق علامة تجارية", "en": "Brand Launch Campaign" },
+    "category": "campaigns",
+    "client": { "ar": "علامة ناشئة", "en": "Emerging Brand" },
+    "location": { "ar": "الرياض", "en": "Riyadh" },
+    "size": { "ar": "حملة متكاملة", "en": "Full campaign" },
+    "duration": { "ar": "٨ أسابيع", "en": "8 weeks" },
+    "services": { "ar": "استراتيجية، محتوى، إدارة منصات", "en": "Strategy, content, social management" },
+    "description": {
+      "ar": "حملة إطلاق متكاملة بدأت من بناء القصة وانتهت بإطلاق تفاعلي حقق وصولًا تجاوز التوقعات. (مشروع تجريبي — استبدله من لوحة التحكم)",
+      "en": "A full launch campaign that started from story-building and ended with an interactive launch exceeding reach targets. (Sample project — replace it from the dashboard)"
+    },
+    "cover": "/uploads/ph-1.jpg",
+    "gallery": ["/uploads/ph-2.jpg", "/uploads/ph-3.jpg"],
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "pr-2",
+    "slug": "experiential-activation",
+    "title": { "ar": "تجربة تفاعلية حضورية", "en": "Experiential Activation" },
+    "category": "experiences",
+    "client": { "ar": "جهة ثقافية", "en": "Cultural Entity" },
+    "location": { "ar": "جدة", "en": "Jeddah" },
+    "size": { "ar": "٣ أيام", "en": "3 days" },
+    "duration": { "ar": "٦ أسابيع تحضير", "en": "6 weeks prep" },
+    "services": { "ar": "تصميم تجربة، إنتاج، توثيق", "en": "Experience design, production, coverage" },
+    "description": {
+      "ar": "تجربة حضورية جعلت الزوار جزءًا من القصة عبر مساحات تفاعلية وتوثيق لحظي. (مشروع تجريبي — استبدله من لوحة التحكم)",
+      "en": "An on-ground experience that made visitors part of the story through interactive spaces and live coverage. (Sample project — replace it from the dashboard)"
+    },
+    "cover": "/uploads/ph-3.jpg",
+    "gallery": ["/uploads/ph-4.jpg"],
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "pr-3",
+    "slug": "visual-identity-project",
+    "title": { "ar": "هوية بصرية متكاملة", "en": "Complete Visual Identity" },
+    "category": "identity",
+    "client": { "ar": "مشروع محلي", "en": "Local Business" },
+    "location": { "ar": "الرياض", "en": "Riyadh" },
+    "size": { "ar": "هوية كاملة", "en": "Full identity" },
+    "duration": { "ar": "٤ أسابيع", "en": "4 weeks" },
+    "services": { "ar": "شعار، هوية، دليل استخدام", "en": "Logo, identity, brand guidelines" },
+    "description": {
+      "ar": "هوية بصرية بُنيت على قصة العلامة وتُرجمت إلى نظام ألوان وخطوط وتطبيقات واضحة. (مشروع تجريبي — استبدله من لوحة التحكم)",
+      "en": "A visual identity built on the brand's story, translated into a clear system of color, type and applications. (Sample project — replace it from the dashboard)"
+    },
+    "cover": "/uploads/ph-6.jpg",
+    "gallery": [],
+    "featured": true,
+    "published": true
+  }
+]

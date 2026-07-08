@@ -1,0 +1,8 @@
+[
+  { "id": "svc-1", "icon": "story", "title": { "ar": "صناعة القصص", "en": "Storytelling" }, "desc": { "ar": "نبني سردًا بصريًا يعبّر عن هوية علامتك ويصل إلى جمهورها الصحيح.", "en": "We craft visual narratives that express your brand and reach the right audience." } },
+  { "id": "svc-2", "icon": "campaign", "title": { "ar": "الحملات الاجتماعية", "en": "Social Campaigns" }, "desc": { "ar": "حملات رقمية مدروسة تصنع تفاعلًا حقيقيًا وتحوّل المتابعين إلى مجتمع.", "en": "Thoughtful digital campaigns that create real engagement and turn followers into community." } },
+  { "id": "svc-3", "icon": "experience", "title": { "ar": "التجارب التفاعلية", "en": "Experiential Activations" }, "desc": { "ar": "فعاليات وتجارب حضورية تجعل الجمهور جزءًا من قصة العلامة.", "en": "Events and on-ground experiences that make audiences part of the brand story." } },
+  { "id": "svc-4", "icon": "content", "title": { "ar": "صناعة المحتوى", "en": "Content Production" }, "desc": { "ar": "تصوير وإنتاج محتوى مرئي عالي الجودة من الفكرة إلى النشر.", "en": "High-quality visual content production, from concept to publishing." } },
+  { "id": "svc-5", "icon": "identity", "title": { "ar": "الهوية البصرية", "en": "Visual Identity" }, "desc": { "ar": "هويات بصرية مميزة تُبنى على استراتيجية وتُرسم بعناية.", "en": "Distinctive visual identities built on strategy and drawn with care." } },
+  { "id": "svc-6", "icon": "strategy", "title": { "ar": "الاستراتيجية الإبداعية", "en": "Creative Strategy" }, "desc": { "ar": "نحوّل أهداف علامتك إلى خطة إبداعية واضحة قابلة للقياس.", "en": "We turn your brand goals into a clear, measurable creative plan." } }
+]

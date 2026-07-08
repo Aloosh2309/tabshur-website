@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Camel";
+  src: url("/fonts/camel-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Camel";
+  src: url("/fonts/camel-thin.woff2") format("woff2");
+  font-weight: 300;
+  font-display: swap;
+}
+
+:root {
+  --font-camel: "Camel";
+  --font-body: "Camel";
+  --chalk-red: #b82132;
+  --chalk-clay: #d2665a;
+  --chalk-peach: #f2b28c;
+  --chalk-blush: #f6ded8;
+  --chalk-paper: #fdf9f7;
+  --chalk-ink: #231f20;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--chalk-paper);
+  color: var(--chalk-ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+
+strong, b, h1, h2, h3, h4 {
+  font-weight: 700;
+}
+
+/* Chalk underline — the signature stroke */
+.chalk-underline {
+  position: relative;
+  display: inline-block;
+}
+.chalk-underline::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: -0.12em;
+  height: 0.14em;
+  width: 100%;
+  border-radius: 999px;
+  background: var(--chalk-red);
+  transform: scaleX(0);
+  transform-origin: var(--underline-origin, right);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+[dir="ltr"] .chalk-underline::after { --underline-origin: left; }
+.chalk-underline.is-on::after,
+a:hover > .chalk-underline::after,
+.group:hover .chalk-underline::after {
+  transform: scaleX(1);
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .chalk-underline::after { transition: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* Chalk stick float animation for hero */
+@keyframes stick-drift {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+.stick-drift { animation: stick-drift 7s ease-in-out infinite; }
+.stick-drift-slow { animation: stick-drift 11s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .stick-drift, .stick-drift-slow { animation: none; }
+}
+
+::selection {
+  background: var(--chalk-peach);
+  color: var(--chalk-ink);
+}
+
+/* Admin form controls */
+.field {
+  @apply w-full rounded-xl border border-chalk-blush bg-white px-4 py-2.5 text-sm outline-none transition focus:border-chalk-clay focus:ring-2 focus:ring-chalk-peach/40;
+}
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-stick bg-chalk-red px-6 py-2.5 text-sm font-bold text-white transition hover:bg-chalk-clay focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chalk-red;
+}
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-stick border-2 border-chalk-ink/15 px-6 py-2.5 text-sm font-bold transition hover:border-chalk-red hover:text-chalk-red;
+}

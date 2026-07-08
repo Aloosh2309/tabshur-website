@@ -1,0 +1,6 @@
+[
+  { "id": "campaigns", "label": { "ar": "حملات", "en": "Campaigns" } },
+  { "id": "experiences", "label": { "ar": "تجارب تفاعلية", "en": "Experiences" } },
+  { "id": "identity", "label": { "ar": "هويات بصرية", "en": "Identity" } },
+  { "id": "content", "label": { "ar": "محتوى", "en": "Content" } }
+]
