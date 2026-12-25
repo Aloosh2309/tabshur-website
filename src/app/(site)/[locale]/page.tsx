@@ -65,7 +65,7 @@ export default async function HomePage({ params }: { params: { locale: Locale } 
           </Reveal>
           <Reveal delay={150} className="relative">
             <div className="overflow-hidden rounded-3xl">
-              <Image src={featured[0]?.cover || "/uploads/ph-1.jpg"} alt="" width={900} height={640} className="aspect-[4/3] w-full object-cover" />
+              <Image src={featured[0]?.cover || "/work/yemeni-spirit/08.jpg"} alt="" width={900} height={640} className="aspect-[4/3] w-full object-cover" />
             </div>
             <div className="absolute -bottom-6 -start-6 hidden h-24 w-24 rounded-3xl bg-chalk-peach md:block" aria-hidden />
           </Reveal>

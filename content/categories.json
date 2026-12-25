@@ -1,6 +1,23 @@
 [
-  { "id": "campaigns", "label": { "ar": "حملات", "en": "Campaigns" } },
-  { "id": "experiences", "label": { "ar": "تجارب تفاعلية", "en": "Experiences" } },
-  { "id": "identity", "label": { "ar": "هويات بصرية", "en": "Identity" } },
-  { "id": "content", "label": { "ar": "محتوى", "en": "Content" } }
+  {
+    "id": "ads",
+    "label": {
+      "ar": "الإعلانات الإبداعية",
+      "en": "Creative Ads"
+    }
+  },
+  {
+    "id": "films",
+    "label": {
+      "ar": "الأفلام المؤسسية",
+      "en": "Institutional Films"
+    }
+  },
+  {
+    "id": "documentaries",
+    "label": {
+      "ar": "السلاسل الوثائقية",
+      "en": "Documentary Series"
+    }
+  }
 ]

@@ -1,38 +1,38 @@
 [
   {
     "id": "st-1",
-    "value": 120,
-    "suffix": "+",
+    "value": 5,
+    "suffix": "",
     "label": {
-      "ar": "مشروع منجز",
-      "en": "Projects delivered"
+      "ar": "أعمال منجزة",
+      "en": "Films delivered"
     }
   },
   {
     "id": "st-2",
-    "value": 45,
-    "suffix": "+",
+    "value": 8,
+    "suffix": "",
     "label": {
-      "ar": "عميل سعيد",
-      "en": "Happy clients"
+      "ar": "عملاء وشركاء",
+      "en": "Clients & partners"
     }
   },
   {
     "id": "st-3",
-    "value": 8,
-    "suffix": "M+",
+    "value": 4,
+    "suffix": "",
     "label": {
-      "ar": "وصول رقمي",
-      "en": "Digital reach"
+      "ar": "خدمات إبداعية",
+      "en": "Creative services"
     }
   },
   {
     "id": "st-4",
-    "value": 6,
-    "suffix": "",
+    "value": 12,
+    "suffix": "+",
     "label": {
-      "ar": "سنوات من الإبداع",
-      "en": "Years of creativity"
+      "ar": "دقيقة من الإنتاج المرئي",
+      "en": "Minutes of film produced"
     }
   }
 ]

@@ -1,8 +1,50 @@
 [
-  { "id": "svc-1", "icon": "story", "title": { "ar": "صناعة القصص", "en": "Storytelling" }, "desc": { "ar": "نبني سردًا بصريًا يعبّر عن هوية علامتك ويصل إلى جمهورها الصحيح.", "en": "We craft visual narratives that express your brand and reach the right audience." } },
-  { "id": "svc-2", "icon": "campaign", "title": { "ar": "الحملات الاجتماعية", "en": "Social Campaigns" }, "desc": { "ar": "حملات رقمية مدروسة تصنع تفاعلًا حقيقيًا وتحوّل المتابعين إلى مجتمع.", "en": "Thoughtful digital campaigns that create real engagement and turn followers into community." } },
-  { "id": "svc-3", "icon": "experience", "title": { "ar": "التجارب التفاعلية", "en": "Experiential Activations" }, "desc": { "ar": "فعاليات وتجارب حضورية تجعل الجمهور جزءًا من قصة العلامة.", "en": "Events and on-ground experiences that make audiences part of the brand story." } },
-  { "id": "svc-4", "icon": "content", "title": { "ar": "صناعة المحتوى", "en": "Content Production" }, "desc": { "ar": "تصوير وإنتاج محتوى مرئي عالي الجودة من الفكرة إلى النشر.", "en": "High-quality visual content production, from concept to publishing." } },
-  { "id": "svc-5", "icon": "identity", "title": { "ar": "الهوية البصرية", "en": "Visual Identity" }, "desc": { "ar": "هويات بصرية مميزة تُبنى على استراتيجية وتُرسم بعناية.", "en": "Distinctive visual identities built on strategy and drawn with care." } },
-  { "id": "svc-6", "icon": "strategy", "title": { "ar": "الاستراتيجية الإبداعية", "en": "Creative Strategy" }, "desc": { "ar": "نحوّل أهداف علامتك إلى خطة إبداعية واضحة قابلة للقياس.", "en": "We turn your brand goals into a clear, measurable creative plan." } }
+  {
+    "id": "svc-1",
+    "icon": "campaign",
+    "title": {
+      "ar": "إنتاج الإعلانات الإبداعية",
+      "en": "Creative Ad Production"
+    },
+    "desc": {
+      "ar": "نبتكر وننتج حملات إعلانية مصممة خصيصاً للعلامات التجارية والقطاعات المؤسسية، ترتكز على فكرة خاطفة وسرد سريع يرفع من معدلات التذكر الذهني ويعزز ارتباط الجمهور بالخدمة أو المنتج.",
+      "en": "We create and produce advertising campaigns tailored to brands and institutions, built on a striking idea and fast-paced storytelling that raises recall and strengthens the audience's connection to the service or product."
+    }
+  },
+  {
+    "id": "svc-2",
+    "icon": "story",
+    "title": {
+      "ar": "إنتاج القصص البصرية",
+      "en": "Visual Story Production"
+    },
+    "desc": {
+      "ar": "نوثق التجارب الإنسانية والمبادرات التنموية والهويات المؤسسية بأسلوب سينمائي مؤثر، يحوّل المعطيات والواقع إلى حكاية بصرية نابضة بالحياة تلامس المشاهد وتقنعه.",
+      "en": "We document human experiences, development initiatives and institutional identities in a moving cinematic style that turns facts and reality into a vivid visual story that touches and convinces the viewer."
+    }
+  },
+  {
+    "id": "svc-3",
+    "icon": "content",
+    "title": {
+      "ar": "إنتاج الأغاني والكليبات",
+      "en": "Song & Music Video Production"
+    },
+    "desc": {
+      "ar": "نقدم منظومة إنتاجية متكاملة للأعمال الغنائية والموسيقية الوطنية والترويجية والمجتمعية؛ بدءاً من كتابة الكلمات والألحان، مروراً بالتوزيع الموسيقي، وصولاً إلى الإخراج والتصوير البصري الاحترافي.",
+      "en": "We offer end-to-end production for national, promotional and community songs and music: from lyrics and composition, through musical arrangement, to professional directing and cinematography."
+    }
+  },
+  {
+    "id": "svc-4",
+    "icon": "strategy",
+    "title": {
+      "ar": "التدريب وبناء القدرات",
+      "en": "Training & Capacity Building"
+    },
+    "desc": {
+      "ar": "نصمم وننفذ برامج تدريبية وورشاً تطبيقية متخصصة في مجالات الكتابة الإبداعية، وصناعة المحتوى الرقمي، والسرد القصصي، وتطوير مهارات الفرق الإعلامية والإبداعية لدى المؤسسات والأفراد.",
+      "en": "We design and deliver specialised training programmes and hands-on workshops in creative writing, digital content creation and storytelling, developing the skills of media and creative teams and individuals."
+    }
+  }
 ]

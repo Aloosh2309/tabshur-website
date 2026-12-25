@@ -1,59 +1,235 @@
 [
   {
     "id": "pr-1",
-    "slug": "brand-launch-campaign",
-    "title": { "ar": "حملة إطلاق علامة تجارية", "en": "Brand Launch Campaign" },
-    "category": "campaigns",
-    "client": { "ar": "علامة ناشئة", "en": "Emerging Brand" },
-    "location": { "ar": "الرياض", "en": "Riyadh" },
-    "size": { "ar": "حملة متكاملة", "en": "Full campaign" },
-    "duration": { "ar": "٨ أسابيع", "en": "8 weeks" },
-    "services": { "ar": "استراتيجية، محتوى، إدارة منصات", "en": "Strategy, content, social management" },
-    "description": {
-      "ar": "حملة إطلاق متكاملة بدأت من بناء القصة وانتهت بإطلاق تفاعلي حقق وصولًا تجاوز التوقعات. (مشروع تجريبي — استبدله من لوحة التحكم)",
-      "en": "A full launch campaign that started from story-building and ended with an interactive launch exceeding reach targets. (Sample project — replace it from the dashboard)"
+    "slug": "yemeni-spirit",
+    "title": {
+      "ar": "روح اليمني",
+      "en": "The Yemeni Spirit"
     },
-    "cover": "/uploads/ph-1.jpg",
-    "gallery": ["/uploads/ph-2.jpg", "/uploads/ph-3.jpg"],
+    "category": "ads",
+    "client": {
+      "ar": "شركة يمن موبايل",
+      "en": "Yemen Mobile"
+    },
+    "location": {
+      "ar": "",
+      "en": ""
+    },
+    "duration": {
+      "ar": "01:07 دقيقة",
+      "en": "01:07 min"
+    },
+    "services": {
+      "ar": "الفكرة الإبداعية، كتابة السيناريو، المعالجة البصرية، الإنتاج",
+      "en": "Creative concept, scriptwriting, visual treatment, production"
+    },
+    "description": {
+      "ar": "إعلان تجاري · كأس العالم 2026\n\nإعلان سينمائي يحتفي بروح الإنسان اليمني وشغفه بكرة القدم، ويسلط الضوء على قدرته على تجاوز الظروف والتحديات، من خلال رسالة تجمع اليمنيين على حلم رياضي وإنساني مشترك.\n\nفكرة إبداعية تربط الشغف الكروي بالهوية الوطنية، صُممت لإيصال رسالة العلامة التجارية بأسلوب عاطفي قريب من الجمهور.",
+      "en": "Commercial film · World Cup 2026\n\nA cinematic commercial celebrating the spirit of the Yemeni people and their passion for football. It highlights their ability to rise above hardship and challenges, with a message that unites Yemenis around a shared sporting and human dream.\n\nA creative idea linking the love of football to national identity, designed to deliver the brand's message in an emotional way that feels close to its audience."
+    },
+    "size": {
+      "ar": "",
+      "en": ""
+    },
+    "cover": "/work/yemeni-spirit/08.jpg",
+    "gallery": [
+      "/work/yemeni-spirit/01.jpg",
+      "/work/yemeni-spirit/02.jpg",
+      "/work/yemeni-spirit/03.jpg",
+      "/work/yemeni-spirit/04.jpg",
+      "/work/yemeni-spirit/05.jpg",
+      "/work/yemeni-spirit/06.jpg",
+      "/work/yemeni-spirit/07.jpg",
+      "/work/yemeni-spirit/09.jpg"
+    ],
     "featured": true,
     "published": true
   },
   {
     "id": "pr-2",
-    "slug": "experiential-activation",
-    "title": { "ar": "تجربة تفاعلية حضورية", "en": "Experiential Activation" },
-    "category": "experiences",
-    "client": { "ar": "جهة ثقافية", "en": "Cultural Entity" },
-    "location": { "ar": "جدة", "en": "Jeddah" },
-    "size": { "ar": "٣ أيام", "en": "3 days" },
-    "duration": { "ar": "٦ أسابيع تحضير", "en": "6 weeks prep" },
-    "services": { "ar": "تصميم تجربة، إنتاج، توثيق", "en": "Experience design, production, coverage" },
-    "description": {
-      "ar": "تجربة حضورية جعلت الزوار جزءًا من القصة عبر مساحات تفاعلية وتوثيق لحظي. (مشروع تجريبي — استبدله من لوحة التحكم)",
-      "en": "An on-ground experience that made visitors part of the story through interactive spaces and live coverage. (Sample project — replace it from the dashboard)"
+    "slug": "unified-voice",
+    "title": {
+      "ar": "فيلم المجلس التنسيقي",
+      "en": "A Unified Voice"
     },
-    "cover": "/uploads/ph-3.jpg",
-    "gallery": ["/uploads/ph-4.jpg"],
+    "category": "films",
+    "client": {
+      "ar": "المجلس التنسيقي الحضرمي الأعلى",
+      "en": "Supreme Hadrami Coordination Council"
+    },
+    "location": {
+      "ar": "حضرموت",
+      "en": "Hadramout"
+    },
+    "duration": {
+      "ar": "02:55 دقيقة",
+      "en": "02:55 min"
+    },
+    "services": {
+      "ar": "",
+      "en": ""
+    },
+    "description": {
+      "ar": "فيلم مؤسسي سينمائي · 2026\n\nفيلم سينمائي يستعرض ملامح من تاريخ حضرموت وهويتها الاجتماعية، مستحضراً محطات من الذاكرة الحضرمية، لينتقل إلى واقعها المعاصر وما يحمله من اختلافات وتحديات، وصولاً إلى رسالة تدعو إلى اجتماع الكلمة وتوحيد الجهود من أجل مستقبل مشترك.",
+      "en": "Cinematic institutional film · 2026\n\nA cinematic film tracing Hadramout's history and social identity. It recalls moments from Hadrami memory, moves to the present with its differences and challenges, and arrives at a message calling for a unified voice and joint efforts towards a shared future."
+    },
+    "size": {
+      "ar": "",
+      "en": ""
+    },
+    "cover": "/work/unified-voice/04.jpg",
+    "gallery": [
+      "/work/unified-voice/01.jpg",
+      "/work/unified-voice/02.jpg",
+      "/work/unified-voice/03.jpg",
+      "/work/unified-voice/05.jpg",
+      "/work/unified-voice/06.jpg",
+      "/work/unified-voice/07.jpg"
+    ],
     "featured": true,
     "published": true
   },
   {
     "id": "pr-3",
-    "slug": "visual-identity-project",
-    "title": { "ar": "هوية بصرية متكاملة", "en": "Complete Visual Identity" },
-    "category": "identity",
-    "client": { "ar": "مشروع محلي", "en": "Local Business" },
-    "location": { "ar": "الرياض", "en": "Riyadh" },
-    "size": { "ar": "هوية كاملة", "en": "Full identity" },
-    "duration": { "ar": "٤ أسابيع", "en": "4 weeks" },
-    "services": { "ar": "شعار، هوية، دليل استخدام", "en": "Logo, identity, brand guidelines" },
-    "description": {
-      "ar": "هوية بصرية بُنيت على قصة العلامة وتُرجمت إلى نظام ألوان وخطوط وتطبيقات واضحة. (مشروع تجريبي — استبدله من لوحة التحكم)",
-      "en": "A visual identity built on the brand's story, translated into a clear system of color, type and applications. (Sample project — replace it from the dashboard)"
+    "slug": "story-of-cinema",
+    "title": {
+      "ar": "حكاية السينما",
+      "en": "The Story of Cinema"
     },
-    "cover": "/uploads/ph-6.jpg",
-    "gallery": [],
+    "category": "documentaries",
+    "client": {
+      "ar": "",
+      "en": ""
+    },
+    "location": {
+      "ar": "المكلا",
+      "en": "Mukalla"
+    },
+    "duration": {
+      "ar": "04:02 دقيقة",
+      "en": "04:02 min"
+    },
+    "services": {
+      "ar": "",
+      "en": ""
+    },
+    "description": {
+      "ar": "سلسلة وثائقية · تراث ثقافي · 2026\n\nنستكشف تاريخ السينما في مدينة المكلا، ونرصد نشأتها وتطورها، وتأثيرها في المجتمع الحضرمي، من خلال استعادة المحطات التاريخية والشخصيات الفنية والقصص التي تركت بصمتها في الذاكرة الثقافية للمدينة.",
+      "en": "Documentary series · Cultural heritage · 2026\n\nWe explore the history of cinema in the city of Mukalla, following its beginnings, its growth and its influence on Hadrami society by revisiting the milestones, artists and stories that left their mark on the city's cultural memory."
+    },
+    "size": {
+      "ar": "",
+      "en": ""
+    },
+    "cover": "/work/story-of-cinema/03.jpg",
+    "gallery": [
+      "/work/story-of-cinema/01.jpg",
+      "/work/story-of-cinema/02.jpg",
+      "/work/story-of-cinema/04.jpg",
+      "/work/story-of-cinema/05.jpg",
+      "/work/story-of-cinema/06.jpg",
+      "/work/story-of-cinema/07.jpg",
+      "/work/story-of-cinema/08.jpg",
+      "/work/story-of-cinema/09.jpg",
+      "/work/story-of-cinema/10.jpg",
+      "/work/story-of-cinema/11.jpg"
+    ],
     "featured": true,
+    "published": true
+  },
+  {
+    "id": "pr-4",
+    "slug": "stars-60",
+    "title": {
+      "ar": "حاضنة الأعمال – ستارز 60",
+      "en": "STARS 60"
+    },
+    "category": "ads",
+    "client": {
+      "ar": "شركة بسمة للتجارة والتطوير العقاري",
+      "en": "Basma Co. for Trading & Real Estate Development"
+    },
+    "location": {
+      "ar": "المكلا",
+      "en": "Mukalla"
+    },
+    "duration": {
+      "ar": "01:20 دقيقة",
+      "en": "01:20 min"
+    },
+    "services": {
+      "ar": "",
+      "en": ""
+    },
+    "description": {
+      "ar": "إعلان إبداعي · 2026\n\nإعلان قصصي يستعرض رحلة شاب طموح يستعيد شغفه وأحلامه بعد سنوات من العمل في بيئة تقليدية، ليجد في حاضنة الأعمال STARS 60 نقطة انطلاق جديدة نحو تحقيق طموحاته، ضمن بيئة عمل متكاملة في قلب مدينة المكلا.",
+      "en": "Creative commercial film · 2026\n\nA story-driven commercial following an ambitious young man who rediscovers his passion and dreams after years in a conventional workplace. In the STARS 60 business incubator he finds a new starting point for his ambitions, within a complete work environment in the heart of Mukalla."
+    },
+    "size": {
+      "ar": "",
+      "en": ""
+    },
+    "cover": "/work/stars-60/01.jpg",
+    "gallery": [
+      "/work/stars-60/02.jpg",
+      "/work/stars-60/03.jpg",
+      "/work/stars-60/04.jpg",
+      "/work/stars-60/05.jpg",
+      "/work/stars-60/06.jpg",
+      "/work/stars-60/07.jpg",
+      "/work/stars-60/08.jpg",
+      "/work/stars-60/09.jpg",
+      "/work/stars-60/10.jpg"
+    ],
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "pr-5",
+    "slug": "story-of-famine",
+    "title": {
+      "ar": "حكاية المجاعة",
+      "en": "The Story of Famine"
+    },
+    "category": "documentaries",
+    "client": {
+      "ar": "",
+      "en": ""
+    },
+    "location": {
+      "ar": "غيل باوزير، حضرموت",
+      "en": "Ghayl Bawazir, Hadramout"
+    },
+    "duration": {
+      "ar": "02:49 دقيقة",
+      "en": "02:49 min"
+    },
+    "services": {
+      "ar": "",
+      "en": ""
+    },
+    "description": {
+      "ar": "وثائقي تاريخي · زراعة وتراث · 2026\n\nنستعيد أحداث المجاعة التي شهدتها حضرموت عام 1941، نتيجة الجفاف وانقطاع التحويلات المالية خلال الحرب العالمية الثانية، ونسلط الضوء على تجربة غيل باوزير في مواجهة الأزمة، مستعرضين دور الزراعة وتوفر المياه الجوفية وتخزين التمور والموارد الغذائية في تعزيز قدرة المجتمع على الصمود.",
+      "en": "Historical documentary · Agriculture & heritage · 2026\n\nWe revisit the famine that struck Hadramout in 1941, caused by drought and the halt of remittances during the Second World War. The film highlights how Ghayl Bawazir faced the crisis, and the role of farming, groundwater and stored dates and food in strengthening the community's resilience."
+    },
+    "size": {
+      "ar": "",
+      "en": ""
+    },
+    "cover": "/work/story-of-famine/02.jpg",
+    "gallery": [
+      "/work/story-of-famine/01.jpg",
+      "/work/story-of-famine/03.jpg",
+      "/work/story-of-famine/04.jpg",
+      "/work/story-of-famine/05.jpg",
+      "/work/story-of-famine/06.jpg",
+      "/work/story-of-famine/07.jpg",
+      "/work/story-of-famine/08.jpg",
+      "/work/story-of-famine/09.jpg",
+      "/work/story-of-famine/10.jpg",
+      "/work/story-of-famine/11.jpg"
+    ],
+    "featured": false,
     "published": true
   }
 ]

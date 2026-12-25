@@ -1,4 +1,42 @@
 [
-  { "id": "cl-1", "name": "Client One", "logo": "/uploads/ph-5.jpg" },
-  { "id": "cl-2", "name": "Client Two", "logo": "/uploads/ph-2.jpg" }
+  {
+    "id": "cl-1",
+    "name": "يمن موبايل | Yemen Mobile",
+    "logo": "/clients/yemen-mobile.png"
+  },
+  {
+    "id": "cl-2",
+    "name": "المجلس التنسيقي الحضرمي الأعلى",
+    "logo": "/clients/hadrami-council.png"
+  },
+  {
+    "id": "cl-3",
+    "name": "شركة بسمة للتجارة والتطوير العقاري | Basma Co.",
+    "logo": "/clients/basma.png"
+  },
+  {
+    "id": "cl-4",
+    "name": "60 Stars للمساحات المرنة",
+    "logo": "/clients/60stars.png"
+  },
+  {
+    "id": "cl-5",
+    "name": "مجمع القصر التجاري | Alqasr Commercial Complex",
+    "logo": "/clients/alqasr.png"
+  },
+  {
+    "id": "cl-6",
+    "name": "أبراج بن محفوظ | Abraj Ben Mahfood",
+    "logo": "/clients/abraj-ben-mahfood.png"
+  },
+  {
+    "id": "cl-7",
+    "name": "ائتلاف الخير للإغاثة الإنسانية | BOHR",
+    "logo": "/clients/bohr.png"
+  },
+  {
+    "id": "cl-8",
+    "name": "مؤسسة دوعن للعمارة | Daw'an Architecture Foundation",
+    "logo": "/clients/dawan-architecture.png"
+  }
 ]

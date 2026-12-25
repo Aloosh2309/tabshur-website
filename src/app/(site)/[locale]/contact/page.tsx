@@ -44,7 +44,7 @@ export default async function ContactPage({ params }: { params: { locale: Locale
               <li><a href={`tel:${settings.contact.phone.replace(/\s/g, "")}`} dir="ltr" className="hover:underline">{settings.contact.phone}</a></li>
               <li className="text-chalk-ink/75">{t(settings.contact.address, l)}</li>
             </ul>
-            <h3 className="mt-8 text-sm font-bold uppercase tracking-widest text-chalk-red">{t(dict.contact.follow, l)}</h3>
+            {Object.values(settings.social).some(Boolean) && <h3 className="mt-8 text-sm font-bold uppercase tracking-widest text-chalk-red">{t(dict.contact.follow, l)}</h3>}
             <div className="mt-3 flex gap-2">
               {Object.entries(settings.social).map(([k, v]) => (
                 <SocialIcon key={k} name={k} href={v} />

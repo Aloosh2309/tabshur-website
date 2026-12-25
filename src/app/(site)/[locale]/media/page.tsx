@@ -46,7 +46,7 @@ function Embed({ item, locale }: { item: MediaItem; locale: Locale }) {
         <div className="aspect-video w-full" />
       )}
       <span className="absolute inset-0 flex items-center justify-center bg-chalk-ink/30 opacity-0 transition group-hover:opacity-100">
-        <span className="rounded-stick bg-white px-5 py-2 text-sm font-bold text-chalk-red">Instagram ↗</span>
+        <span className="rounded-stick bg-white px-5 py-2 text-sm font-bold text-chalk-red">{item.url.includes("instagram.com") ? "Instagram" : locale === "ar" ? "شاهد العمل" : "Watch"} ↗</span>
       </span>
     </a>
   );
