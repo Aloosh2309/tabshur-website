@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import ChalkPattern from "@/components/ChalkPattern";
+import HeroSlideshow, { type HeroSlide } from "@/components/HeroSlideshow";
 import SketchBackground from "@/components/SketchBackground";
 import Reveal from "@/components/Reveal";
 import Counter from "@/components/Counter";
@@ -10,6 +10,27 @@ import { dict, t } from "@/lib/i18n";
 import type { Locale, Settings, Service, Stat, Client, Project, Category } from "@/lib/types";
 
 export const revalidate = 120;
+
+function toSlide(p: Project, l: Locale, categories: Category[]): HeroSlide {
+  // Descriptions open with a short genre line, then a blank line, then the text
+  const parts = t(p.description, l).split("\n\n");
+  const client = t(p.client, l);
+  const category = categories.find((c) => c.id === p.category);
+  return {
+    href: `/${l}/work/${p.slug}`,
+    title: t(p.title, l),
+    altTitle: p.title[l === "ar" ? "en" : "ar"],
+    genre: parts.length > 1 ? parts[0] : "",
+    text: parts.length > 1 ? parts[1] : parts[0],
+    facts: [
+      client
+        ? { label: t(dict.project.client, l), value: client }
+        : { label: t(dict.project.category, l), value: t(category?.label, l) },
+      { label: t(dict.project.duration, l), value: t(p.duration, l) },
+    ].filter((f) => f.value),
+    images: p.slideImages?.length ? p.slideImages : [p.cover],
+  };
+}
 
 export default async function HomePage({ params }: { params: { locale: Locale } }) {
   const l = params.locale;
@@ -25,34 +46,19 @@ export default async function HomePage({ params }: { params: { locale: Locale } 
 
   return (
     <>
-      {/* Hero */}
-      <section className="relative flex min-h-[92vh] items-center overflow-hidden pt-24 text-white">
-        <SketchBackground src="/backgrounds/bg-sun.jpg" portrait="/backgrounds/bg-sun-portrait.jpg" overlay="bg-gradient-to-t from-black/55 via-black/20 to-black/30" />
-        <div className="relative mx-auto w-full max-w-6xl px-5 py-16">
-          <Reveal>
-            <p className="mb-4 inline-block rounded-stick bg-white/15 px-4 py-1.5 text-sm font-bold text-chalk-blush backdrop-blur-sm">
-              {t(settings.hero.eyebrow, l)}
-            </p>
-          </Reveal>
-          <Reveal delay={100}>
-            <h1 className="max-w-3xl text-5xl font-bold leading-[1.15] md:text-7xl">
-              {t(settings.hero.title, l)}
-            </h1>
-          </Reveal>
-          <Reveal delay={200}>
-            <p className="mt-6 max-w-2xl text-lg leading-9 text-white/85 md:text-xl">
-              {t(settings.hero.subtitle, l)}
-            </p>
-          </Reveal>
-          <Reveal delay={300}>
-            <div className="mt-9 flex flex-wrap gap-4">
-              <Link href={`/${l}/work`} className="btn-primary text-base">{t(settings.hero.ctaWork, l)}</Link>
-              <Link href={`/${l}/contact`} className="inline-flex items-center justify-center gap-2 rounded-stick border-2 border-white/60 px-6 py-2.5 text-base font-bold text-white transition hover:border-white hover:bg-white/10">{t(settings.hero.ctaContact, l)}</Link>
-            </div>
-          </Reveal>
-        </div>
-        <ChalkPattern seed={5} rows={1} animate className="pointer-events-none absolute -bottom-6 w-full" opacity={0.35} />
-      </section>
+      {/* Hero slideshow */}
+      <HeroSlideshow
+        locale={l}
+        viewLabel={t(dict.sections.viewProject, l)}
+        intro={{
+          eyebrow: t(settings.hero.eyebrow, l),
+          title: t(settings.hero.title, l),
+          subtitle: t(settings.hero.subtitle, l),
+          ctaWork: t(settings.hero.ctaWork, l),
+          ctaContact: t(settings.hero.ctaContact, l),
+        }}
+        slides={featured.map((p) => toSlide(p, l, categories))}
+      />
 
       {/* About */}
       <section className="mx-auto max-w-6xl px-5 py-24">
@@ -71,6 +77,28 @@ export default async function HomePage({ params }: { params: { locale: Locale } 
           </Reveal>
         </div>
       </section>
+
+      {/* Why Tabshur */}
+      {settings.why && t(settings.why.body, l) && (
+        <section className="mx-auto max-w-6xl px-5 pb-24">
+          <div className="relative overflow-hidden rounded-[2rem] bg-chalk-board text-white">
+            <Image src="/chalk/board-green-swirl.jpg" alt="" fill sizes="(min-width: 1152px) 1112px, 100vw" className="object-cover" />
+            <div className="absolute inset-0 bg-black/20" />
+            <Image src="/chalk/scribble-9.webp" alt="" width={900} height={757} className="pointer-events-none absolute -end-8 -top-12 w-36 md:w-44" />
+            <Image src="/chalk/scribble-11.webp" alt="" width={900} height={537} className="pointer-events-none absolute -bottom-8 -start-10 w-44 md:w-80" />
+            <div className="relative grid gap-8 px-7 pb-36 pt-28 md:grid-cols-[1fr_1.9fr] md:gap-12 md:px-14 md:py-24">
+              <Reveal>
+                <h2 className="text-4xl font-bold leading-snug text-chalk-blush md:text-5xl">
+                  <span className="chalk-underline is-on">{t(settings.why.title, l)}</span>
+                </h2>
+              </Reveal>
+              <Reveal delay={120} className="md:pe-20">
+                <p className="whitespace-pre-line text-lg leading-9 text-white/90">{t(settings.why.body, l)}</p>
+              </Reveal>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Founder message */}
       {settings.founder.show && (

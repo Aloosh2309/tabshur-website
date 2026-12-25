@@ -12,6 +12,7 @@ const config: Config = {
           blush: "#F6DED8",
           paper: "#FDF9F7",
           ink: "#231F20",
+          board: "#17352B",
         },
       },
       fontFamily: {

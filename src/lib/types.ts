@@ -14,6 +14,8 @@ export interface Project {
   description: L;
   cover: string;
   gallery: string[];
+  /** Stills for the home slideshow; falls back to the cover. */
+  slideImages?: string[];
   featured: boolean;
   published: boolean;
 }
@@ -28,6 +30,7 @@ export interface ContactMessage { id: string; name: string; email: string; phone
 export interface Settings {
   hero: { eyebrow: L; title: L; subtitle: L; ctaWork: L; ctaContact: L };
   about: { title: L; body: L };
+  why?: { title: L; body: L };
   founder: { show: boolean; name: L; role: L; quote: L; image: string };
   contact: { email: string; phone: string; address: L; mapEmbed: string };
   social: Record<string, string>;

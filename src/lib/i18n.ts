@@ -29,6 +29,7 @@ export const dict = {
   },
   project: {
     client: { ar: "العميل", en: "Client" },
+    category: { ar: "التصنيف", en: "Category" },
     location: { ar: "الموقع", en: "Location" },
     size: { ar: "حجم المشروع", en: "Project size" },
     duration: { ar: "المدة", en: "Duration" },

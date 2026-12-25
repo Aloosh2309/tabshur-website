@@ -135,7 +135,11 @@
       "/work/story-of-cinema/11.jpg"
     ],
     "featured": true,
-    "published": true
+    "published": true,
+    "slideImages": [
+      "/work/story-of-cinema/03.jpg",
+      "/work/story-of-cinema/06.jpg"
+    ]
   },
   {
     "id": "pr-4",

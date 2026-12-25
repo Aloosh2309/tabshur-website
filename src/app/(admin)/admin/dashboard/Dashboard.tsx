@@ -380,6 +380,7 @@ function MessagesViewer({ items, onChange }: { items: ContactMessage[]; onChange
 /* ---------- Settings ---------- */
 function SettingsEditor({ settings, onChange }: { settings: Settings; onChange: (v: Settings) => void }) {
   const s = settings;
+  const why = s.why || { title: { ar: "", en: "" }, body: { ar: "", en: "" } };
   const socialKeys = ["instagram", "twitter", "linkedin", "youtube", "tiktok", "whatsapp"];
   return (
     <div className="space-y-6">
@@ -398,6 +399,13 @@ function SettingsEditor({ settings, onChange }: { settings: Settings; onChange: 
         <div className="space-y-4">
           <LInput label="العنوان" value={s.about.title} onChange={(title) => onChange({ ...s, about: { ...s.about, title } })} />
           <LInput label="النص" textarea value={s.about.body} onChange={(body) => onChange({ ...s, about: { ...s.about, body } })} />
+        </div>
+      </Card>
+      <Card>
+        <h2 className="mb-5 text-lg font-bold text-chalk-red">لماذا طبشور؟</h2>
+        <div className="space-y-4">
+          <LInput label="العنوان" value={why.title} onChange={(title) => onChange({ ...s, why: { ...why, title } })} />
+          <LInput label="النص" textarea value={why.body} onChange={(body) => onChange({ ...s, why: { ...why, body } })} />
         </div>
       </Card>
       <Card>

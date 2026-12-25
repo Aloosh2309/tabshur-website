@@ -31,6 +31,16 @@
       "en": "Tabshur for Creative Writing was founded in the city of Mukalla in 2026 as a creative house specialised in shaping ideas and producing visual and audio content, with a vision that goes beyond conventional templates. Our work starts from a firm belief that a strong idea is at the heart of all successful communication. We combine the precision of creative writing with the beauty of visual storytelling to give brands and institutions a distinctive voice and an influential presence that meets audience expectations and serves both sustainable development and market goals."
     }
   },
+  "why": {
+    "title": {
+      "ar": "لماذا طبشور؟",
+      "en": "Why Tabshur?"
+    },
+    "body": {
+      "ar": "استُلهم اسم «طبشور» من دلالة الكتابة بالطبشور على السبورة؛ بوصفها نقطة التأسيس الأولى التي تتشكل عندها الأفكار بوضوح على مساحة فارغة، وتُصاغ فيها المعرفة بجهد فكري أصيل يمنح كل فكرة هويتها المستقلة.\n\nوفي ظل التسارع التقني وتنامي الاعتماد على أدوات الذكاء الاصطناعي وما يرافقه من تشابه في القوالب النصية، تلتزم طبشور بالحفاظ على أصالة الكتابة الإبداعية ووهجها الإنساني؛ مرتكزةً على عمق التفكير، ودقة الصياغة، والقدرة على تحويل الأفكار الأولية إلى محتوى إبداعي وبصري رصين يرسخ في ذهن الجمهور ويحقق أهداف الشركاء.",
+      "en": "The name “Tabshur” (chalk) comes from the act of writing on a blackboard: the first point where ideas take clear shape on an empty surface, and where knowledge is formed through original thinking that gives every idea its own identity.\n\nAs technology accelerates and reliance on AI tools grows, bringing ever more similar texts, Tabshur is committed to preserving the originality and human glow of creative writing. We rely on deep thinking, precise wording and the ability to turn first ideas into considered creative and visual content that stays with audiences and achieves our partners' goals."
+    }
+  },
   "founder": {
     "show": true,
     "name": {
@@ -57,7 +67,7 @@
     "mapEmbed": "https://www.google.com/maps?q=Al+Mukalla,+Hadramout,+Yemen&z=12&output=embed"
   },
   "social": {
-    "instagram": "",
+    "instagram": "https://www.instagram.com/tabshurr1",
     "twitter": "",
     "linkedin": "",
     "youtube": "",
