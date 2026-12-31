@@ -28,6 +28,8 @@ export interface Category { id: string; label: L }
 export interface ContactMessage { id: string; name: string; email: string; phone?: string; subject?: string; message: string; at: string; read?: boolean }
 
 export interface Settings {
+  /** Home page "Our Numbers" section; hidden only when false */
+  showStats?: boolean;
   hero: { eyebrow: L; title: L; subtitle: L; ctaWork: L; ctaContact: L };
   about: { title: L; body: L };
   why?: { title: L; body: L };

@@ -46,6 +46,8 @@ export default async function HomePage({ params }: { params: { locale: Locale } 
   ]);
   const featured = projects.filter((p) => p.published && p.featured).slice(0, 6);
 
+  const showStats = settings.showStats !== false;
+
   return (
     <>
       {/* Hero slideshow */}
@@ -134,27 +136,29 @@ export default async function HomePage({ params }: { params: { locale: Locale } 
       </section>
 
       {/* Statistics */}
-      <section className="relative overflow-hidden py-24 text-white">
-        <SketchBackground src="/backgrounds/bg-lines.jpg" overlay="bg-chalk-red/40" />
-        <div className="relative mx-auto max-w-6xl px-5">
-          <Reveal>
-            <h2 className="text-center text-4xl font-bold md:text-5xl">{t(dict.sections.stats, l)}</h2>
-          </Reveal>
-          <div className="mt-14 grid grid-cols-2 gap-10 text-center md:grid-cols-4">
-            {stats.map((s, i) => (
-              <Reveal key={s.id} delay={i * 100}>
-                <div className="text-5xl font-bold md:text-6xl">
-                  <Counter value={s.value} suffix={s.suffix} />
-                </div>
-                <p className="mt-3 text-chalk-blush">{t(s.label, l)}</p>
-              </Reveal>
-            ))}
+      {showStats && (
+        <section className="relative overflow-hidden py-24 text-white">
+          <SketchBackground src="/backgrounds/bg-lines.jpg" overlay="bg-chalk-red/40" />
+          <div className="relative mx-auto max-w-6xl px-5">
+            <Reveal>
+              <h2 className="text-center text-4xl font-bold md:text-5xl">{t(dict.sections.stats, l)}</h2>
+            </Reveal>
+            <div className="mt-14 grid grid-cols-2 gap-10 text-center md:grid-cols-4">
+              {stats.map((s, i) => (
+                <Reveal key={s.id} delay={i * 100}>
+                  <div className="text-5xl font-bold md:text-6xl">
+                    <Counter value={s.value} suffix={s.suffix} />
+                  </div>
+                  <p className="mt-3 text-chalk-blush">{t(s.label, l)}</p>
+                </Reveal>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Featured projects */}
-      <section className="mx-auto max-w-6xl px-5 py-24">
+      <section className={`mx-auto max-w-6xl px-5 pb-24 ${showStats ? "pt-24" : ""}`}>
         <Reveal>
           <div className="flex flex-wrap items-end justify-between gap-4">
             <h2 className="text-4xl font-bold md:text-5xl">{t(dict.sections.featured, l)}</h2>
