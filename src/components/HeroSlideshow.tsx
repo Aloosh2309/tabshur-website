@@ -128,7 +128,7 @@ export default function HeroSlideshow({ locale, intro, slides, viewLabel }: Prop
               <Star className="right-[6%] top-[10%] w-[16%] text-chalk-blush" />
               <Star className="right-0 top-[32%] w-[10%] text-chalk-red" />
               <Star className="bottom-[14%] left-[4%] w-[10%] text-chalk-red" />
-              <Image src="/chalk/tv.webp" alt="" width={1320} height={1240} priority sizes="(min-width: 768px) 440px, 75vw" className="relative mx-auto w-[78%]" />
+              <Image src="/chalk/tv-original.webp" alt="" width={1320} height={1240} priority sizes="(min-width: 768px) 440px, 75vw" className="relative mx-auto w-[78%]" />
             </div>
           </div>
         </div>

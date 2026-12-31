@@ -4,7 +4,9 @@ import HeroSlideshow, { type HeroSlide } from "@/components/HeroSlideshow";
 import SketchBackground from "@/components/SketchBackground";
 import Reveal from "@/components/Reveal";
 import Counter from "@/components/Counter";
-import { ProjectCard, ServiceIcon } from "@/components/cards";
+import ClientsBar from "@/components/ClientsBar";
+import ServicesBoard from "@/components/ServicesBoard";
+import { ProjectCard } from "@/components/cards";
 import { readContent } from "@/lib/content";
 import { dict, t } from "@/lib/i18n";
 import type { Locale, Settings, Service, Stat, Client, Project, Category } from "@/lib/types";
@@ -100,40 +102,35 @@ export default async function HomePage({ params }: { params: { locale: Locale } 
         </section>
       )}
 
-      {/* Founder message */}
+      {/* Founder message / vision */}
       {settings.founder.show && (
-        <section className="relative overflow-hidden py-28 text-white">
-          <SketchBackground src="/backgrounds/bg-frame.jpg" portrait="/backgrounds/bg-frame-portrait.jpg" overlay="bg-black/30" />
-          <div className="relative mx-auto max-w-3xl px-8 text-center sm:px-16">
-            <Reveal>
-              <p className="text-sm font-bold uppercase tracking-widest text-chalk-peach">{t(settings.founder.role, l)}</p>
-              <blockquote className="mt-6 text-2xl font-bold leading-snug sm:text-3xl md:text-4xl">
-                “{t(settings.founder.quote, l)}”
-              </blockquote>
-              <p className="mt-6 text-lg text-white/80">— {t(settings.founder.name, l)}</p>
-            </Reveal>
+        <section className="mx-auto max-w-6xl px-5 pb-24">
+          <div className="relative overflow-hidden rounded-[2rem] bg-chalk-ink text-white">
+            <Image src="/chalk/board-black-soft.jpg" alt="" fill sizes="(min-width: 1152px) 1112px, 100vw" className="object-cover" />
+            <div className="absolute inset-0 bg-black/20" />
+            <Image src="/chalk/scribble-14.webp" alt="" width={800} height={644} className="pointer-events-none absolute -end-8 -top-10 w-36 md:w-48" />
+            <Image src="/chalk/scribble-7.webp" alt="" width={682} height={800} className="pointer-events-none absolute -bottom-10 -start-6 w-28 md:w-40" />
+            <div className="relative grid gap-8 px-7 pb-36 pt-28 md:grid-cols-[1fr_1.9fr] md:gap-12 md:px-14 md:py-28">
+              <Reveal>
+                <h2 className="text-4xl font-bold leading-snug text-chalk-blush md:text-5xl">
+                  <span className="chalk-underline is-on">{t(settings.founder.role, l)}</span>
+                </h2>
+              </Reveal>
+              <Reveal delay={120} className="md:pe-20">
+                <blockquote className="text-2xl font-bold leading-relaxed md:text-3xl md:leading-relaxed">{t(settings.founder.quote, l)}</blockquote>
+                <p className="mt-5 text-lg text-white/90">{t(settings.founder.name, l)}</p>
+              </Reveal>
+            </div>
           </div>
         </section>
       )}
 
       {/* Services */}
-      <section className="mx-auto max-w-6xl px-5 py-24">
-        <Reveal>
-          <h2 className="text-center text-4xl font-bold md:text-5xl">{t(dict.sections.services, l)}</h2>
-        </Reveal>
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((s, i) => (
-            <Reveal key={s.id} delay={(i % 3) * 100}>
-              <div className="group h-full rounded-3xl border border-chalk-blush bg-white p-8 transition hover:-translate-y-1 hover:shadow-lg hover:shadow-chalk-blush">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-chalk-blush text-chalk-red transition group-hover:bg-chalk-red group-hover:text-white">
-                  <ServiceIcon name={s.icon} />
-                </div>
-                <h3 className="mt-5 text-xl font-bold">{t(s.title, l)}</h3>
-                <p className="mt-3 leading-8 text-chalk-ink/70">{t(s.desc, l)}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
+      <section className="mx-auto max-w-6xl px-5 pb-24">
+        <ServicesBoard
+          title={t(dict.sections.services, l)}
+          services={services.map((s) => ({ id: s.id, icon: s.icon, title: t(s.title, l), desc: t(s.desc, l) }))}
+        />
       </section>
 
       {/* Statistics */}
@@ -181,13 +178,9 @@ export default async function HomePage({ params }: { params: { locale: Locale } 
           <Reveal>
             <h2 className="text-center text-4xl font-bold md:text-5xl">{t(dict.sections.clients, l)}</h2>
           </Reveal>
-          <div className="mt-12 grid grid-cols-3 items-center gap-8 sm:grid-cols-4 md:grid-cols-6">
-            {clients.map((c, i) => (
-              <Reveal key={c.id} delay={(i % 6) * 60}>
-                <Image src={c.logo} alt={c.name} width={200} height={120} className="mx-auto h-16 w-auto object-contain opacity-70 grayscale transition hover:opacity-100 hover:grayscale-0" />
-              </Reveal>
-            ))}
-          </div>
+          <Reveal delay={100} className="mt-12">
+            <ClientsBar clients={clients} />
+          </Reveal>
         </section>
       )}
     </>

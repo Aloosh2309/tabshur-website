@@ -67,6 +67,48 @@ a:hover > .chalk-underline::after,
   transform: scaleX(1);
 }
 
+/* Chalk frame that draws itself around the active service */
+.chalk-frame {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 3.5;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+  transition: stroke-dashoffset 0.35s ease, opacity 0.35s ease;
+}
+.chalk-frame.is-on {
+  stroke-dashoffset: 0;
+  opacity: 0.9;
+  transition: stroke-dashoffset 0.9s cubic-bezier(0.5, 0, 0.2, 1), opacity 0.1s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .chalk-frame, .chalk-frame.is-on { transition: none; }
+}
+
+/* Client logos moving from left to right */
+.clients-bar {
+  overflow: hidden;
+  padding-block: 0.5rem;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+.clients-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: clients-move 32s linear infinite;
+}
+.clients-bar:hover .clients-track { animation-play-state: paused; }
+@keyframes clients-move {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .clients-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; row-gap: 2rem; }
+  .clients-copy { display: none; }
+}
+
 /* Scroll reveal */
 .reveal {
   opacity: 0;
